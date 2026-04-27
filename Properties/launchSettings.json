@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Prodotti_Abbigliamento": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
